@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-03 by SUNAT — 2 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-04 by SUNAT — 2 rates. Updated 2026-12-05.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | PEN | buy | 3.471 |
+| USD | PEN | buy | 3.473 |
 | USD | PEN | sell | 3.477 |
 
 </details>
