@@ -32,12 +32,12 @@ The image is rendered live, so it follows the tax authority's publications on np
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-31 by SUNAT — 2 rates. Updated 2026-12-31.</summary>
+<summary>Table as text: published 2027-01-01 by SUNAT — 2 rates. Updated 2027-01-01.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | PEN | buy | 3.495 |
-| USD | PEN | sell | 3.503 |
+| USD | PEN | buy | 3.482 |
+| USD | PEN | sell | 3.496 |
 
 </details>
 
